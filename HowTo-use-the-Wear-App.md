@@ -6,6 +6,8 @@ The GesturesID Activity can be used to create new measurements. A press on the g
 
 The current test setup is to let users type in a character sequence, e.g. "correcthorsebatterystaple", on a physical keyboard while measuring the acceleration. After each input we stop the measurement and start a new one. This process should be repeated several times for each user, e.g. ten times.
 
+Please make sure, that after one user has finished all measurements, the app is restarted (e.g. by swiping the app away and restarting it or rebooting the watch). This then generates a new `userID`, that helps identifying which measurements belong to which user.
+
 At the moment, the individualization of the measurements has to be done manually. To do this, we have to transfer the database with the recordings to a PC:
 ```
 adb -d pull /sdcard/Android/data/fent.de.tum.in.gesturesid/files/Download/SensorMeasurements.db
